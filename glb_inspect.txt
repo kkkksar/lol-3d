@@ -1,0 +1,7 @@
+﻿meshes=1
+mesh[0] name= primitives=2
+  primitive[0] material=0 indices=0 positionAccessor=2
+  primitive[1] material=1 indices=1 positionAccessor=2
+materials=2
+material[0] name=Body alpha=OPAQUE doubleSided=
+material[1] name=GarenBody alpha=OPAQUE doubleSided=
